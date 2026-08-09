@@ -4,7 +4,7 @@ onnxruntime==1.10.0
 pydantic==1.9.1
 --find-links https://download.pytorch.org/whl/torch_stable.html
 torch==1.11.0+cpu
-transformers==4.10.0
+transformers==5.3.0
 uvicorn==0.17.6
 fastt5==0.1.4
 keybert==0.5.1
