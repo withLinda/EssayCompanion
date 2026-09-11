@@ -1,5 +1,5 @@
 fastapi==0.78.0
-nltk==3.7
+nltk==3.10.0
 onnxruntime==1.10.0
 pydantic==1.9.1
 --find-links https://download.pytorch.org/whl/torch_stable.html
